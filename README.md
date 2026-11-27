@@ -97,6 +97,9 @@ python jira_issue_search.py \
 ```
 
 ## Arize Phoenix tracing
+<img width="1842" height="920" alt="image" src="https://github.com/user-attachments/assets/cc43ad00-d8eb-4250-9a7f-fc44de418118" />
+<img width="1862" height="947" alt="Arize-2" src="https://github.com/user-attachments/assets/7692d1ef-3e82-48b2-a533-37f87106bcbc" />
+
 
 Phoenix tracing is opt-in. After installing the project dependencies, start a
 local Phoenix server in one terminal:
